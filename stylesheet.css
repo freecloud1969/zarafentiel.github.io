@@ -7,9 +7,11 @@ h1 {
 }
 a {
     font-size: 1.8vw;
+    text-decoration: none;
 }
 p{
     color: black;
+    font-size: 1.25vw;
 }
 body {
     padding: 1%;
@@ -38,7 +40,10 @@ body {
     position: relative;
 }
 .dropdownTab {
-    font-size: 1.5vw;
+    font-size: 1.2vw;
+}
+.dropdownTabSpacing {
+    font-size: 2vw;
 }
 .dropdown-content {
     display: none;
